@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="ScrollForge is a scroll-synced cinematic storytelling website."
+    />
+    <title>ScrollForge | Scroll-synced cinematic story</title>
+    <link rel="stylesheet" href="/styles/main.css" />
+  </head>
+  <body>
+    <div class="video-stage" aria-hidden="true">
+      <canvas class="story-video" data-story-canvas></canvas>
+      <div class="cinema-grade"></div>
+      <div class="cinema-vignette"></div>
+    </div>
+
+    <aside class="scroll-hud" aria-label="Scroll progress">
+      <span class="scroll-hud__label" data-progress-label>00%</span>
+      <span class="scroll-hud__track">
+        <span class="scroll-hud__bar" data-progress-bar></span>
+      </span>
+      <button
+        class="scroll-hud__button"
+        type="button"
+        data-video-toggle
+        aria-pressed="false"
+      >
+        Pause
+      </button>
+    </aside>
+
+    <main id="app" class="site-shell"></main>
+
+    <noscript>
+      <section class="noscript-message">
+        <h1>ScrollForge</h1>
+        <p>This experience needs JavaScript to sync video frames with scroll.</p>
+      </section>
+    </noscript>
+
+    <script type="module" src="/scripts/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+node_modules
+dist
+source/
+.env*
+.next
+.cache
+.env
+!.env.example
+*.pem
+.vercel

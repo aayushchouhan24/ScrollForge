@@ -1,0 +1,85 @@
+{
+  "sections": [
+    {
+      "id": "hero",
+      "variant": "hero",
+      "align": "center",
+      "eyebrow": "ScrollForge",
+      "title": "Frame by frame, the story follows your scroll.",
+      "description": "A single-page cinematic prototype where video, copy, and interface details move on one controlled timeline.",
+      "button": {
+        "label": "Enter the sequence",
+        "href": "#story-one"
+      }
+    },
+    {
+      "id": "story-one",
+      "variant": "copy",
+      "align": "left",
+      "pin": true,
+      "eyebrow": "Scene 01",
+      "title": "The video never free-runs.",
+      "description": "Scroll progress is translated into precise video time, so every section can land on a deliberate frame instead of chasing an autoplay loop."
+    },
+    {
+      "id": "story-two",
+      "variant": "features",
+      "align": "right",
+      "eyebrow": "Scene 02",
+      "title": "Overlay layers arrive on cue.",
+      "description": "GSAP timelines handle staggered cards, directional entrances, and copy fades while the paused media element is scrubbed in the background.",
+      "features": [
+        {
+          "kicker": "Scrub",
+          "title": "ScrollTrigger sync",
+          "text": "Document progress updates the video frame with a small requestAnimationFrame guard."
+        },
+        {
+          "kicker": "Pin",
+          "title": "Held scenes",
+          "text": "Key sections pin long enough for text and visual beats to resolve."
+        },
+        {
+          "kicker": "Fallback",
+          "title": "Mobile aware",
+          "text": "Pinned motion is reduced on small screens while the story remains readable."
+        }
+      ]
+    },
+    {
+      "id": "highlight",
+      "variant": "highlight",
+      "align": "center",
+      "pin": true,
+      "eyebrow": "Highlight",
+      "title": "One timeline controls the frame, the rhythm, and the reveal.",
+      "description": "The strongest scene is pinned so the visual meter, copy, and background frame can build together without breaking the scroll flow.",
+      "metrics": [
+        {
+          "value": "0s",
+          "label": "native autoplay"
+        },
+        {
+          "value": "1x",
+          "label": "scroll source"
+        },
+        {
+          "value": "5",
+          "label": "story scenes"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "variant": "outro",
+      "align": "center",
+      "eyebrow": "Outro",
+      "title": "Forge the next scroll story.",
+      "description": "Use this MVP as a foundation for product launches, explainers, portfolio narratives, and immersive campaign pages.",
+      "button": {
+        "label": "Replay from top",
+        "href": "#hero"
+      }
+    }
+  ]
+}
